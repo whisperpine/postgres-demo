@@ -22,7 +22,7 @@
           default = pkgs.mkShellNoCC {
             # The Nix packages installed in the dev environment.
             packages = with pkgs; [
-              postgresql_18 # for `psql` command
+              postgresql_19 # for `psql` command
               sqlfluff # sql linter and formatter
               pgcli # an alternative to psql
               just # just a command runner
